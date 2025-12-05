@@ -1,0 +1,1 @@
+Agrega aquí tu HDR de entorno, por ejemplo: studio.hdr

@@ -1,0 +1,1 @@
+Agrega aquí tu modelo humano en formato GLB, por ejemplo: character.glb

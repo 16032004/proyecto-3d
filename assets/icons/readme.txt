@@ -1,0 +1,1 @@
+Agrega aquí tu icono de pestaña, por ejemplo: favicon.png

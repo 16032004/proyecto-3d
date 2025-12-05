@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Escena 3D – Examen Gráficos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #000;
+            font-family: Arial, sans-serif;
+        }
+
+        #container {
+            width: 100vw;
+            height: calc(100vh - 150px);
+            display: block;
+        }
+
+        footer {
+            height: 150px;
+            background: rgba(10, 10, 10, 0.95);
+            color: #e0e0e0;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: stretch;
+            padding: 10px 20px;
+            box-sizing: border-box;
+        }
+
+        footer .info {
+            flex: 1;
+            padding-right: 20px;
+        }
+
+        footer h1 {
+            font-size: 20px;
+            font-weight: bold;
+            margin: 0 0 5px 0;
+            color: #a8e6ff;
+        }
+
+        footer p {
+            margin: 2px 0;
+            font-size: 13px;
+        }
+
+        footer .controles {
+            flex: 1;
+            font-size: 12px;
+        }
+
+        footer table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+        }
+
+        footer th, footer td {
+            border: 1px solid #555;
+            padding: 3px 5px;
+            text-align: left;
+        }
+
+        footer th {
+            background: #222;
+        }
+    </style>
+</head>
+<body>
+    <div id="container"></div>
+
+    <footer>
+        <div class="info">
+            <h1>Ciudad Niebla – Patrulla Nocturna</h1>
+            <p><strong>Integrante:</strong> Perez Enriquez Hugo Abdel</p>
+            <p><strong>Núm. de control:</strong> 22201124</p>
+            <p><strong>Escena 3D:</strong> Personaje con animaciones, entorno HDR, niebla y colisiones.</p>
+        </div>
+
+        <div class="controles">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tecla / Acción</th>
+                        <th>Descripción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>W / S</td><td>Avanzar / Retroceder</td></tr>
+                    <tr><td>A / D</td><td>Girar izquierda / derecha</td></tr>
+                    <tr><td>1</td><td>Animación Caminar</td></tr>
+                    <tr><td>2</td><td>Animación Correr</td></tr>
+                    <tr><td>3</td><td>Animación Saltar</td></tr>
+                    <tr><td>4</td><td>Animación Bailar</td></tr>
+                    <tr><td>5</td><td>Animación Disparar</td></tr>
+                    <tr><td>Espacio</td><td>Detener animación (Idle)</td></tr>
+                    <tr><td>Mouse</td><td>Rotar cámara</td></tr>
+                    <tr><td>Rueda Mouse</td><td>Acercar/Alejar cámara</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </footer>
+
+    <!-- SOLO ESTE script -->
+    <script type="module" src="main.js"></script>
+</body>
+</html>

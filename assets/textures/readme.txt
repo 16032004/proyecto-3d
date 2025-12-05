@@ -1,0 +1,1 @@
+Agrega aquí tu textura de piso, por ejemplo: floor_diffuse.jpg
